@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>合同会社SACK（SACK LLC）｜医療機関の運営支援・IT/AI導入コンサルティング</title>
+  <meta name="description" content="合同会社SACK（SACK LLC）は、医療機関・クリニックの経営運営コンサルティング、Web制作・広報、IT・AIシステム開発導入、採用・総務経理代行を行うパートナー企業です。">
+  <style>
+    /* =========================================
+       カラー変数・基本設定
+    ========================================= */
+    :root {
+      --navy-dark: #0f233c;
+      --navy-main: #1b365d;
+      --blue-accent: #2563eb;
+      --teal-accent: #0d9488;
+      --bg-light: #f8fafc;
+      --bg-blue-tint: #f0f5fa;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* =========================================
+       ヘッダー
+    ========================================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name-ja {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+
+    .brand-name-en {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--teal-accent);
+      letter-spacing: 0.12em;
+      margin-top: 2px;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-list a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy-main);
+      transition: color 0.2s;
+      position: relative;
+    }
+
+    .nav-list a:hover {
+      color: var(--blue-accent);
+    }
+
+    .nav-cta {
+      background-color: var(--navy-main);
+      color: var(--white) !important;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 0.88rem !important;
+      transition: background-color 0.2s !important;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--blue-accent) !important;
+    }
+
+    /* =========================================
+       メインビジュアル（ヒーロー）
+    ========================================= */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-main) 60%, #1e4b6d 100%);
+      color: var(--white);
+      padding: 96px 0 104px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, rgba(13, 148, 136, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #e2e8f0;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .hero-title {
+      font-size: clamp(1.75rem, 4vw, 2.65rem);
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+    }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      color: #cbd5e1;
+      line-height: 1.85;
+      margin-bottom: 36px;
+      max-width: 700px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--teal-accent);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 14px 28px;
+      border-radius: 6px;
+      transition: background-color 0.2s, transform 0.15s;
+    }
+
+    .btn-primary:hover {
+      background-color: #0f766e;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 14px 28px;
+      border-radius: 6px;
+      transition: background-color 0.2s;
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    /* =========================================
+       共通セクション見出し
+    ========================================= */
+    section {
+      padding: 84px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .section-en {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--teal-accent);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      letter-spacing: 0.03em;
+    }
+
+    .section-desc {
+      margin-top: 14px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 660px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* =========================================
+       事業内容（4事業カード）
+    ========================================= */
+    #services {
+      background-color: var(--bg-light);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 32px;
+      box-shadow: 0 2px 8px rgba(15, 35, 60, 0.04);
+      transition: box-shadow 0.2s, border-color 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      border-color: #94a3b8;
+      box-shadow: 0 8px 20px rgba(15, 35, 60, 0.08);
+    }
+
+    .service-card-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background-color: var(--bg-blue-tint);
+      color: var(--navy-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-num {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--teal-accent);
+      letter-spacing: 0.08em;
+      display: block;
+    }
+
+    .service-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      line-height: 1.4;
+    }
+
+    .service-detail {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+    }
+
+    .service-tags {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px dashed #e2e8f0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .service-tag {
+      font-size: 0.78rem;
+      background-color: var(--bg-light);
+      color: var(--navy-main);
+      border: 1px solid #cbd5e1;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+
+    /* =========================================
+       会社概要（テーブル）
+    ========================================= */
+    #company {
+      background-color: var(--white);
+    }
+
+    .company-table-wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      border-top: 2px solid var(--navy-main);
+    }
+
+    .company-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .company-table th,
+    .company-table td {
+      padding: 20px 18px;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+      font-size: 0.96rem;
+    }
+
+    .company-table th {
+      width: 28%;
+      background-color: var(--bg-light);
+      color: var(--navy-dark);
+      font-weight: 700;
+    }
+
+    .company-table td {
+      color: var(--text-main);
+    }
+
+    .company-biz-list {
+      list-style: decimal;
+      padding-left: 1.25em;
+    }
+
+    .company-biz-list li {
+      margin-bottom: 4px;
+    }
+
+    .company-biz-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* =========================================
+       お問い合わせセクション
+    ========================================= */
+    #contact {
+      background-color: var(--bg-blue-tint);
+    }
+
+    .contact-wrapper {
+      max-width: 840px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .contact-direct-box {
+      background-color: var(--white);
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 28px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .contact-mail-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .contact-mail-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .contact-mail-address {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      word-break: break-all;
+    }
+
+    .contact-direct-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-mail {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--navy-main);
+      color: var(--white);
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-mail:hover {
+      background-color: var(--blue-accent);
+    }
+
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--white);
+      color: var(--navy-main);
+      border: 1px solid var(--navy-main);
+      padding: 11px 18px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .btn-copy:hover {
+      background-color: var(--bg-light);
+    }
+
+    .btn-copy.copied {
+      background-color: var(--teal-accent);
+      border-color: var(--teal-accent);
+      color: var(--white);
+    }
+
+    /* 簡易お問い合わせフォームUI（メーラー連携） */
+    .contact-form-card {
+      background-color: var(--white);
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 36px 32px;
+    }
+
+    .form-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      margin-bottom: 8px;
+    }
+
+    .form-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      margin-bottom: 6px;
+    }
+
+    .badge-req {
+      display: inline-block;
+      background-color: #dc2626;
+      color: var(--white);
+      font-size: 0.7rem;
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .badge-opt {
+      display: inline-block;
+      background-color: #64748b;
+      color: var(--white);
+      font-size: 0.7rem;
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--text-main);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--blue-accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    textarea.form-control {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background-color: var(--navy-main);
+      color: var(--white);
+      border: none;
+      padding: 15px 24px;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--blue-accent);
+    }
+
+    /* =========================================
+       フッター
+    ========================================= */
+    footer {
+      background-color: var(--navy-dark);
+      color: #cbd5e1;
+      padding: 48px 0 32px;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-company {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .footer-address {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    .footer-nav a:hover {
+      color: var(--white);
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+
+    /* =========================================
+       レスポンシブ調整（タブレット・スマホ）
+    ========================================= */
+    @media (max-width: 768px) {
+      .header-inner {
+        height: auto;
+        padding: 14px 0;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .nav-list {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 64px 0 72px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .company-table th,
+      .company-table td {
+        display: block;
+        width: 100%;
+        padding: 12px 16px;
+      }
+
+      .company-table th {
+        border-bottom: none;
+        padding-bottom: 4px;
+      }
+
+      .company-table td {
+        padding-top: 4px;
+        padding-bottom: 16px;
+      }
+
+      .contact-direct-box,
+      .contact-form-card {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <!-- logo.png を同じフォルダに置くと表示されます（未配置時は自動で非表示になります） -->
+        <img src="logo.png" alt="合同会社SACK ロゴ" class="brand-logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <span class="brand-name-ja">合同会社SACK</span>
+          <span class="brand-name-en">SACK LLC</span>
+        </div>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="#services">事業内容</a></li>
+          <li><a href="#company">会社概要</a></li>
+          <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- メインビジュアル -->
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="hero-badge">MEDICAL OPERATIONS &amp; IT SOLUTIONS</span>
+        <h1 class="hero-title">医療の現場を、<br>ITと運営支援で次のステージへ。</h1>
+        <p class="hero-lead">
+          合同会社SACK（SACK LLC）は、医療機関・クリニックに特化した運営コンサルティング、Web広報支援、AI・業務システム開発、採用・総務事務代行を通じて、医療従事者が診療に専念できるスマートな病院・クリニック運営を実現します。
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn-primary">事業内容を見る</a>
+          <a href="#company" class="btn-outline">会社概要</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 事業内容 -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">OUR SERVICES</span>
+          <h2 class="section-title">事業内容</h2>
+          <p class="section-desc">クリニックの現場課題に即した経営支援からデジタル化・バックオフィス構築まで、4つの柱で総合的にサポートいたします。</p>
+        </div>
+
+        <div class="service-grid">
+          <!-- 事業1 -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M18 9l-5 5-4-4-3 3"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="service-num">SERVICE 01</span>
+                <h3 class="service-title">医療機関の経営・運営コンサルティング事業</h3>
+              </div>
+            </div>
+            <p class="service-detail">
+              クリニックの運営効率化、院内業務フローの改善、新規開院および分院展開における立ち上げから安定稼働まで総合的に支援いたします。
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">運営効率化</span>
+              <span class="service-tag">業務フロー改善</span>
+              <span class="service-tag">新規開院・分院展開支援</span>
+            </div>
+          </article>
+
+          <!-- 事業2 -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="service-num">SERVICE 02</span>
+                <h3 class="service-title">Web制作・広報マーケティング事業</h3>
+              </div>
+            </div>
+            <p class="service-detail">
+              医療機関向け公式ホームページの企画・制作・保守管理をはじめ、患者様向け情報発信のSNS運用支援、院内掲示物や案内パンフレットの制作を行います。
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">公式HP制作・保守管理</span>
+              <span class="service-tag">SNS運用支援</span>
+              <span class="service-tag">院内掲示物・パンフレット制作</span>
+            </div>
+          </article>
+
+          <!-- 事業3 -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <div>
+                <span class="service-num">SERVICE 03</span>
+                <h3 class="service-title">IT・AIシステム開発及び導入支援事業</h3>
+              </div>
+            </div>
+            <p class="service-detail">
+              日々の診療・事務作業を省力化する業務効率化ツールやAIシステムの企画・開発、ならびに院内ネットワーク・PC機器の導入・保守サポートを提供します。
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">AI・業務効率化ツール開発</span>
+              <span class="service-tag">院内ネットワーク構築</span>
+              <span class="service-tag">PC機器導入・保守サポート</span>
+            </div>
+          </article>
+
+          <!-- 事業4 -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="service-num">SERVICE 04</span>
+                <h3 class="service-title">採用事務・総務経理代行及び研修支援事業</h3>
+              </div>
+            </div>
+            <p class="service-detail">
+              求人応募者管理や面接日程調整等の採用事務補助、各種契約・リース管理などの総務経理業務代行、医療従事者向け接遇・業務研修の企画運営を行います。
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">採用事務・応募者管理</span>
+              <span class="service-tag">契約・リース・総務経理代行</span>
+              <span class="service-tag">接遇・業務研修企画</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 会社概要 -->
+    <section id="company">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">COMPANY PROFILE</span>
+          <h2 class="section-title">会社概要</h2>
+        </div>
+
+        <div class="company-table-wrap">
+          <table class="company-table">
+            <tbody>
+              <tr>
+                <th>商号</th>
+                <td>合同会社SACK（英語表記：SACK LLC）</td>
+              </tr>
+              <tr>
+                <th>代表社員</th>
+                <td>吉田 亜季</td>
+              </tr>
+              <tr>
+                <th>設立</th>
+                <td>2026年12月（予定）</td>
+              </tr>
+              <tr>
+                <th>資本金</th>
+                <td>1,000,000円</td>
+              </tr>
+              <tr>
+                <th>本店所在地</th>
+                <td>大阪府大阪市淀川区十三【〇丁目〇番〇号】</td>
+              </tr>
+              <tr>
+                <th>事業内容</th>
+                <td>
+                  <ol class="company-biz-list">
+                    <li>医療機関の経営・運営コンサルティング事業</li>
+                    <li>Web制作・広報マーケティング事業</li>
+                    <li>IT・AIシステム開発及び導入支援事業</li>
+                    <li>採用事務・総務経理代行及び研修支援事業</li>
+                  </ol>
+                </td>
+              </tr>
+              <tr>
+                <th>主な取引先</th>
+                <td>医療法人社団適塾会（よどがわ内科クリニック／天下茶屋駅前クリニック）</td>
+              </tr>
+              <tr>
+                <th>連絡先</th>
+                <td><a href="mailto:【作成した新規Gmailアドレス】" style="color: var(--blue-accent); text-decoration: underline;">【作成した新規Gmailアドレス】</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">CONTACT</span>
+          <h2 class="section-title">お問い合わせ</h2>
+          <p class="section-desc">業務のご依頼・ご相談・お取引に関するお問い合わせは、下記メールアドレスまたはフォームよりご連絡ください。</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- 直接メール起動・アドレスコピーエリア -->
+          <div class="contact-direct-box">
+            <div class="contact-mail-info">
+              <span class="contact-mail-label">代表窓口メールアドレス</span>
+              <span class="contact-mail-address" id="targetEmail">【作成した新規Gmailアドレス】</span>
+            </div>
+            <div class="contact-direct-btns">
+              <a href="mailto:【作成した新規Gmailアドレス】" class="btn-mail">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                メーラーを起動する
+              </a>
+              <button type="button" class="btn-copy" id="copyBtn" onclick="copyEmailAddress()">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                <span id="copyBtnText">アドレスをコピー</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 簡易お問い合わせフォームUI（送信時に件名・本文を自動生成してメーラー起動） -->
+          <div class="contact-form-card">
+            <h3 class="form-title">お問い合わせメール作成フォーム</h3>
+            <p class="form-note">必要事項をご入力のうえ「メール作成画面を開く」を押すと、入力内容が反映されたメールソフトが起動します。</p>
+            <form id="contactForm" onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label for="orgName" class="form-label">貴院名・貴社名<span class="badge-opt">任意</span></label>
+                <input type="text" id="orgName" class="form-control" placeholder="例：医療法人〇〇会 〇〇クリニック">
+              </div>
+              <div class="form-group">
+                <label for="senderName" class="form-label">お名前<span class="badge-req">必須</span></label>
+                <input type="text" id="senderName" class="form-control" required placeholder="例：山田 太郎">
+              </div>
+              <div class="form-group">
+                <label for="inquiryType" class="form-label">お問い合わせ項目<span class="badge-req">必須</span></label>
+                <select id="inquiryType" class="form-control" required>
+                  <option value="医療機関の経営・運営コンサルティングについて">1. 医療機関の経営・運営コンサルティングについて</option>
+                  <option value="Web制作・広報マーケティングについて">2. Web制作・広報マーケティングについて</option>
+                  <option value="IT・AIシステム開発及び導入支援について">3. IT・AIシステム開発及び導入支援について</option>
+                  <option value="採用事務・総務経理代行及び研修支援について">4. 採用事務・総務経理代行及び研修支援について</option>
+                  <option value="その他のお問い合わせ">5. その他のお問い合わせ</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="messageBody" class="form-label">お問い合わせ内容<span class="badge-req">必須</span></label>
+                <textarea id="messageBody" class="form-control" required placeholder="ご相談内容やご連絡希望日時などをご記入ください。"></textarea>
+              </div>
+              <button type="submit" class="btn-submit">メール作成画面を開く</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- フッター -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-company">合同会社SACK（SACK LLC）</div>
+          <div class="footer-address">〒532-0025 大阪府大阪市淀川区新北野2丁目1番7号</div>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="#services">事業内容</a></li>
+          <li><a href="#company">会社概要</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="copyright">&copy; 2026 SACK LLC. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // 会社メールアドレス設定（ここも新規Gmailアドレスに書き換えてください）
+    const COMPANY_EMAIL = "sack.yoshida@gmail.com";
+
+    // メールアドレスコピー機能
+    function copyEmailAddress() {
+      const btn = document.getElementById("copyBtn");
+      const btnText = document.getElementById("copyBtnText");
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(COMPANY_EMAIL).then(() => {
+          showCopiedState(btn, btnText);
+        });
+      } else {
+        const textArea = document.createElement("textarea");
+        textArea.value = COMPANY_EMAIL;
+        textArea.style.position = "fixed";
+        textArea.style.left = "-9999px";
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        try {
+          document.execCommand("copy");
+          showCopiedState(btn, btnText);
+        } catch (err) {
+          alert("メールアドレス: " + COMPANY_EMAIL);
+        }
+        document.body.removeChild(textArea);
+      }
+    }
+
+    function showCopiedState(btn, btnText) {
+      btn.classList.add("copied");
+      btnText.textContent = "コピーしました";
+      setTimeout(() => {
+        btn.classList.remove("copied");
+        btnText.textContent = "アドレスをコピー";
+      }, 2500);
+    }
+
+    // 簡易フォーム入力内容を件名・本文に反映してmailto起動
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const org = document.getElementById("orgName").value.trim();
+      const name = document.getElementById("senderName").value.trim();
+      const type = document.getElementById("inquiryType").value;
+      const bodyText = document.getElementById("messageBody").value.trim();
+
+      const subject = `【Webお問い合わせ】${type}（${org ? org + " " : ""}${name}様）`;
+      const body = [
+        "合同会社SACK 御中",
+        "",
+        "Webサイトより以下の内容でお問い合わせいたします。",
+        "----------------------------------------",
+        `■ 貴院名・貴社名：${org \vert{}\vert{} "（未記入）"}`, `■ お名前：${name}`,
+        `■ お問い合わせ項目：${type}`, "■ お問い合わせ内容：", bodyText, "----------------------------------------" ].join("\n");  const mailtoUrl = `mailto:${encodeURIComponent(COMPANY_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoUrl;
+    }
+  </script>
+</body>
+</html>
